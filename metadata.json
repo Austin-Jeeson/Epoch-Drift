@@ -1,0 +1,6 @@
+{
+  "name": "Epoch Drift",
+  "description": "A sleek futuristic desert-dunes endless runner game tailored for AI and Data Science students, delivered as a single self-contained HTML5 file.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
